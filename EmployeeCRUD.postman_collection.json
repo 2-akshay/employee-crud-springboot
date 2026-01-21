@@ -1,43 +1,110 @@
 {
-	"info": {
-		"_postman_id": "506a65a1-a5b9-44b0-bee8-c4dadd96d30f",
-		"name": "EmployeeCRUD",
-		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-		"_exporter_id": "45248263",
-		"_collection_link": "https://akshay-1212049.postman.co/workspace/fc316dc6-529e-4e68-886f-5b8ce628bbd7/collection/45248263-506a65a1-a5b9-44b0-bee8-c4dadd96d30f?action=share&source=collection_link&creator=45248263"
-	},
-	"item": [
-		{
-			"name": "CREATE Employee (POST)",
-			"request": {
-				"method": "GET",
-				"header": []
-			},
-			"response": []
-		},
-		{
-			"name": "LIST Employees (GET)",
-			"request": {
-				"method": "GET",
-				"header": []
-			},
-			"response": []
-		},
-		{
-			"name": "UPDATE Employee (PUT)",
-			"request": {
-				"method": "GET",
-				"header": []
-			},
-			"response": []
-		},
-		{
-			"name": "DELETE Employee (DELETE)",
-			"request": {
-				"method": "GET",
-				"header": []
-			},
-			"response": []
-		}
-	]
+  "info": {
+    "_postman_id": "506a65a1-a5b9-44b0-bee8-c4dadd96d30f",
+    "name": "EmployeeCRUD",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "45248263",
+    "_collection_link": "https://go.postman.co/collection/45248263-506a65a1-a5b9-44b0-bee8-c4dadd96d30f?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "CREATE Employee (POST)",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 4,\r\n  \"name\": \"Sam\",\r\n  \"email\": \"Akshay@gmail.com\",\r\n  \"phoneNumber\": \"9677543210\",\r\n  \"department\": \"IT\",\r\n  \"designation\": \"Junior Developer\",\r\n  \"salary\": 80000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8081/employee/create",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "employee",
+            "create"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "LIST Employees (GET)",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8081/employee/list",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8081",
+          "path": [
+            "employee",
+            "list"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UPDATE Employee (PUT)",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"id\": 1,\r\n  \"name\": \"Akshay Sangale\",\r\n  \"email\": \"akshay.s@gmail.com\",\r\n  \"phoneNumber\": \"9876543210\",\r\n  \"department\": \"IT\",\r\n  \"designation\": \"Software Engineer\",\r\n  \"salary\": 55000\r\n}\r\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/employee/update\n",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employee",
+            "update\n"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE Employee (DELETE)",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/employee/delete/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "employee",
+            "delete",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
 }
