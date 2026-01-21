@@ -1,0 +1,43 @@
+{
+	"info": {
+		"_postman_id": "506a65a1-a5b9-44b0-bee8-c4dadd96d30f",
+		"name": "EmployeeCRUD",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45248263",
+		"_collection_link": "https://akshay-1212049.postman.co/workspace/fc316dc6-529e-4e68-886f-5b8ce628bbd7/collection/45248263-506a65a1-a5b9-44b0-bee8-c4dadd96d30f?action=share&source=collection_link&creator=45248263"
+	},
+	"item": [
+		{
+			"name": "CREATE Employee (POST)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "LIST Employees (GET)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "UPDATE Employee (PUT)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE Employee (DELETE)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
